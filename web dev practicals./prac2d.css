@@ -1,0 +1,150 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body Styling */
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url("eduback.jpg") no-repeat center center fixed;
+    background-size: cover;
+    color: #333;
+    padding: 20px;
+  }
+  
+  /* Header */
+  header {
+    background-color: black;
+    color: white;
+    padding: 30px 0;
+    text-align: center;
+  }
+  
+  header h1 {
+    font-size: 2.2rem;
+    margin-bottom: 10px;
+  }
+  
+  /* Navigation Bar */
+  nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    background-color: black;
+  }
+  
+  nav ul li {
+    margin: 0 15px;
+  }
+  
+  nav ul li a {
+    display: inline-block;
+    padding: 15px 10px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  nav ul li a:hover {
+    background-color: #222;
+    border-radius: 5px;
+  }
+  
+  /* Main Container */
+  main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Headings */
+  main h2 {
+    color: black;
+    margin-bottom: 15px;
+  }
+  
+  /* Paragraphs */
+  main p {
+    margin-bottom: 15px;
+    font-size: 1.05rem;
+  }
+  
+  /* Login Form */
+  .login-form {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    margin-bottom: 30px;
+  }
+  
+  .login-form form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  .form-control {
+    margin-bottom: 20px;
+  }
+  
+  .form-control label {
+    display: block;
+    margin-bottom: 6px;
+    color: #111;
+  }
+  
+  .form-control input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    width: 100%;
+  }
+  
+  .form-control input:focus {
+    border-color: #000;
+    outline: none;
+  }
+  
+  /* Login Button */
+  button.btn {
+    padding: 12px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+  
+  button.btn:hover {
+    background-color: #333;
+  }
+  
+  /* Links */
+  a {
+    color: #000;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+  }
+  
+  /* Footer */
+  footer {
+    text-align: center;
+    background-color: #f1f1f1;
+    color: #333;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 14px;
+    border-radius: 8px;
+  }
+  

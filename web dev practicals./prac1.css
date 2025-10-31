@@ -1,0 +1,155 @@
+body {
+    background: url("tastymeal.jpg") ;
+    font-family: sans-serif;
+    padding: 20px;
+  }
+  
+  h1 {
+    font-size: 40px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-family: Impact, serif;
+    text-align: center;
+  }
+  
+  h2 {
+    font-size: 30px;
+    font-family: Impact, serif;
+    text-align: center;
+  }
+  
+  p {
+    text-align: center;
+  }
+  
+  .menu {
+    width: 80%;
+    max-width: 500px;
+    background-color: rgb(232, 221, 14);
+    margin: auto;
+    padding: 20px;
+  }
+  
+  .established {
+    font-style: italic;
+  }
+  
+  img {
+    display: block;
+    margin: -25px auto 0;
+  }
+  
+  hr {
+    height: 2px;
+    background-color: brown;
+    border: none;
+  }
+  
+  .bottom-line {
+    margin-top: 25px;
+  }
+  
+  .item {
+    display: flex;
+    justify-content: space-between;
+    margin: 0.5em 0;
+    padding: 0 10px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .item p {
+    margin: 5px 0;
+    font-size: 18px;
+  }
+  
+  .flavor, .dessert, .meal {
+    text-align: left;
+    width: 75%;
+  }
+  
+  .price {
+    text-align: right;
+    width: 25%;
+    font-weight: bold;
+  }
+  
+  .address {
+    margin-bottom: 5px;
+  }
+  
+  a {
+    color: white;
+    text-decoration: none;
+  }
+  
+  a:visited {
+    color: white;
+  }
+  
+  a:hover {
+    color: brown;
+  }
+  
+  a:active {
+    color: brown;
+  }
+  
+  /* Buttons */
+  .buttons {
+    text-align: center;
+    margin: 20px 0;
+  }
+  
+  .btn {
+    display: inline-block;
+    background-color: #e63946;
+    color: white;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+  }
+  
+  .btn:hover {
+    background-color: #d62828;
+  }
+  
+  .btn:active {
+    background-color: #a4161a;
+  }
+  
+  /* Booking & Contact Sections */
+  .booking, .contact {
+    text-align: center;
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    color: white;
+    padding: 25px;
+    border-radius: 8px;
+  }
+  
+  .booking a, .contact a {
+    font-weight: bold;
+    color: white;
+  }
+  
+  .booking a:hover, .contact a:hover {
+    color: #d62828;
+  }
+  
+  .booking a:active, .contact a:active {
+    color: #a4161a;
+  }
+  
+  
+  footer {
+    color: white;
+    font-weight: bolder;
+    background-color: black;
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 15px;
+    margin-top: 20px;
+  }
+  

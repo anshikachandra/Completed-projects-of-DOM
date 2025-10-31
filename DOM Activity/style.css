@@ -1,0 +1,44 @@
+/* body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    padding: 20px;
+    font-size: 20px;
+}
+
+button {
+    font-size: large;
+    padding: 10px;
+    margin-left:10px;
+    border-radius: 5px;
+    border: none;
+    background-color: lightgrey;
+}
+
+button:hover {
+    background-color: #ddd;
+}
+
+#myButton1 {
+    background-color: lightblue;
+}
+#myButton1:hover {
+    background-color: #b3d4fc;
+}
+#myButton2 {
+    background-color: lightgreen;
+}
+#myButton2:hover {
+    background-color: #b3fcb3;
+}
+#myButton3 {
+    background-color: lightpink;
+}
+#myButton3:hover {
+    background-color: #fcb3d4;
+}
+input {
+    padding: 14px;
+    border-radius: 5px;
+    border: 1px solid grey;
+}
+ */
